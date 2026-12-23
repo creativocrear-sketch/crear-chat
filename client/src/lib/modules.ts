@@ -90,7 +90,7 @@ export const MODULE_GROUPS: ModuleGroup[] = [
         name: "Asignación de conversaciones",
         title: "Cada chat con la persona indicada",
         description:
-          "Reparte las conversaciones entre los agentes humanos de tu equipo para que cada cliente sea atendido por quien corresponde.",
+          "Reparte las conversaciones entre los agentes humanos de tu equipo para que cada cliente sea atendido por quien corresponde. Si un cliente vuelve a escribir, regresa al asesor que lo atendió.",
         benefit: "Ningún cliente se queda sin respuesta ni es atendido dos veces.",
         href: "/modulos/whatsapp-business-api",
         icon: Shuffle,
