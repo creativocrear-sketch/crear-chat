@@ -50,7 +50,7 @@ const CAPABILITIES = [
     title: "Conversaciones y canales",
     badge: "Todos los planes",
     href: "/modulos/whatsapp-business-api",
-    text: "WhatsApp Business API, Instagram y Facebook Messenger en un solo lugar. En Inicio eliges uno; desde Crecimiento, los tres.",
+    text: "WhatsApp Business API, Instagram y Facebook Messenger en un solo lugar. En Inicio eliges uno; desde Crecimiento, los tres. Puedes conectar el número que ya usas en la app WhatsApp Business sin dejarla.",
   },
   {
     icon: Headphones,
@@ -64,14 +64,14 @@ const CAPABILITIES = [
     title: "Agentes y asistente de IA",
     badge: "Todos los planes",
     href: "/modulos/inteligencia-artificial",
-    text: "Agentes de IA que atienden 24/7 y un asistente que sugiere respuestas a tus asesores en tiempo real.",
+    text: "Agentes de IA que atienden 24/7, entienden fotos, etiquetan y pasan a una persona cuando hace falta, y un asistente que sugiere respuestas a tus asesores en tiempo real.",
   },
   {
     icon: Package,
     title: "Catálogo e inventario",
     badge: "Desde Crecimiento",
     href: "/modulos/catalogo-inventario",
-    text: "Una página pública con tus productos para compartir en la conversación, de 1.000 productos a ilimitados.",
+    text: "Una página pública con tus productos, de 1.000 a ilimitados, y pedidos dentro de WhatsApp: el cliente confirma y recibe el total con tus datos de pago.",
   },
   {
     icon: FileText,
@@ -120,7 +120,7 @@ const CAPABILITIES = [
     title: "Reportes",
     badge: "Desde Crecimiento",
     href: "/modulos/reportes-analitica",
-    text: "Métricas de rendimiento del equipo para hacer seguimiento a la atención.",
+    text: "Tiempos de respuesta, ranking del equipo, cierres por categoría y mapa de calor, con exportación a Excel.",
   },
 ];
 

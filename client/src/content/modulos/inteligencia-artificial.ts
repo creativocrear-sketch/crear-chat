@@ -1,4 +1,4 @@
-import { Bot, CalendarDays, Clock, Gauge, KeyRound, Sparkles, UserCheck, Users } from "lucide-react";
+import { Bot, CalendarDays, CheckCheck, Clock, Gauge, Hand, ImageIcon, KeyRound, Plug, Sparkles, Tags, UserCheck, Users } from "lucide-react";
 import type { ModulePageData } from "./types";
 
 export const inteligenciaArtificial: ModulePageData = {
@@ -75,6 +75,36 @@ export const inteligenciaArtificial: ModulePageData = {
       description: "La IA y tus agentes humanos trabajan sobre las mismas conversaciones y el mismo historial del cliente.",
     },
     {
+      icon: Hand,
+      title: "Paso a una persona",
+      description:
+        "Si el cliente pide hablar con una persona o la IA no puede resolver la consulta, le envía tu mensaje de transferencia, se pausa en esa conversación y avisa a tu equipo con una notificación.",
+    },
+    {
+      icon: ImageIcon,
+      title: "Entiende las fotos del cliente",
+      description:
+        "Cuando el cliente envía una imagen, la IA la analiza para responder. Y si pregunta por un producto, puede responder con las fotos de tu catálogo.",
+    },
+    {
+      icon: CheckCheck,
+      title: "Cierre automático",
+      description:
+        "La IA cierra la conversación cuando el cliente se despide y su consulta quedó resuelta, con un mensaje de despedida opcional.",
+    },
+    {
+      icon: Tags,
+      title: "Etiquetado automático",
+      description:
+        "Después de cada mensaje, la IA asigna las etiquetas de tu empresa que correspondan, por ejemplo «Consulta de precio» o «Reclamo», para que tu equipo encuentre y filtre las conversaciones.",
+    },
+    {
+      icon: Plug,
+      title: "Conexión con tus sistemas",
+      description:
+        "Con las acciones HTTP, el agente puede consultar o enviar información a otros sistemas durante la conversación, por ejemplo para generar un enlace de pago.",
+    },
+    {
       icon: UserCheck,
       title: "Continuidad con tu asesor",
       description:
@@ -90,7 +120,8 @@ export const inteligenciaArtificial: ModulePageData = {
     {
       icon: Gauge,
       title: "Respuestas de IA según tu plan",
-      description: "500 respuestas al mes en Inicio, 3.000 en Crecimiento, 15.000 en PRO e ilimitadas en Elite.",
+      description:
+        "500 respuestas al mes en Inicio, 3.000 en Crecimiento, 15.000 en PRO e ilimitadas en Elite. En Mi Consumo ves cuántas llevas, y recibes avisos al 80 % y al 100 %.",
     },
   ],
   benefits: [
@@ -174,6 +205,21 @@ export const inteligenciaArtificial: ModulePageData = {
       question: "¿Qué pasa si un cliente que ya atendió un asesor vuelve a escribir?",
       answer:
         "Si la última respuesta se la dio una persona de tu equipo en los últimos 7 días, la conversación nueva se le asigna directamente a ella y recibe una notificación. La IA no responde el tema; solo le avisa al cliente que su asesor le contestará en breve.",
+    },
+    {
+      question: "¿Qué hace la IA cuando el cliente pide hablar con una persona?",
+      answer:
+        "Si activas la transferencia, la IA le envía al cliente tu mensaje de transferencia, deja de responder en esa conversación y la deja pendiente con la etiqueta «Requiere humano». Tu equipo recibe una notificación con sonido. Cuando la conversación se marca como resuelta, la IA vuelve a atender el siguiente mensaje.",
+    },
+    {
+      question: "¿Qué pasa cuando se acaban las respuestas de IA del mes?",
+      answer:
+        "Antes de llegar al límite recibes avisos en la plataforma al 80 % y al 90 %, y un mensaje de WhatsApp al 80 %. Si se agotan, la IA deja de responder hasta el mes siguiente, pero los mensajes siguen llegando y tu equipo puede atender sin restricciones. Si amplías tu plan, la IA se reactiva de inmediato.",
+    },
+    {
+      question: "¿Cuenta como una respuesta de IA si el agente envía fotos?",
+      answer:
+        "Cada respuesta del agente cuenta como una sola, aunque sea larga, incluya fotos del catálogo o analice una imagen que envió el cliente. Las respuestas de tu equipo, los mensajes de los flujos, las campañas y las plantillas no consumen respuestas de IA.",
     },
     {
       question: "¿La IA reemplaza a mi equipo?",

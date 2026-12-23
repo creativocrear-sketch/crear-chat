@@ -1,4 +1,4 @@
-import { BarChart3, FileSpreadsheet, Users } from "lucide-react";
+import { BarChart3, CheckCircle2, FileSpreadsheet, Filter, Grid3x3, Users } from "lucide-react";
 import type { ModulePageData } from "./types";
 
 export const reportesAnalitica: ModulePageData = {
@@ -7,12 +7,13 @@ export const reportesAnalitica: ModulePageData = {
   seo: {
     title: "Reportes de atención al cliente por WhatsApp | crear.chat",
     description:
-      "Reportes y estadísticas con métricas de rendimiento de tu equipo de atención por WhatsApp. Disponibles desde el plan Crecimiento de crear.chat.",
+      "Reportes de atención por WhatsApp: tiempos de respuesta, resolución, ranking de asesores, cierres, mapa de calor y exportación a Excel. Desde el plan Crecimiento de crear.chat.",
   },
   eyebrow: "Módulo · Control y seguimiento",
   h1: "Reportes y analítica de la atención a tus clientes",
   intro: [
     "El módulo de reportes y estadísticas de crear.chat te muestra métricas de rendimiento de tu equipo, para que sepas cómo avanza la atención a tus clientes y tomes decisiones con información.",
+    "Ves el total de conversaciones, la tasa de resolución, el tiempo de primera respuesta comparado con el periodo anterior, el ranking de tu equipo, cómo terminó cada conversación y en qué horas llegan más mensajes. Todo se puede exportar a Excel.",
     "Está disponible en los planes Crecimiento, PRO y Elite.",
   ],
   availability: [{ label: "Reportes", values: [false, true, true, true] }],
@@ -41,13 +42,34 @@ export const reportesAnalitica: ModulePageData = {
     {
       icon: BarChart3,
       title: "Reportes y estadísticas",
-      description: "Métricas de rendimiento del equipo de atención, en la misma plataforma.",
+      description:
+        "Total de conversaciones, tasa de resolución y tiempo de primera respuesta, comparados con el periodo anterior, además de contactos nuevos y activos y volumen de mensajes por canal.",
       badge: "Desde Crecimiento",
     },
     {
       icon: Users,
       title: "Seguimiento del equipo",
-      description: "Una visión de cómo trabajan tus agentes humanos en la atención a clientes.",
+      description: "Ranking de tus asesores por conversaciones atendidas, tiempo de primera respuesta y tasa de resolución.",
+      badge: "Desde Crecimiento",
+    },
+    {
+      icon: CheckCircle2,
+      title: "Cómo terminó cada conversación",
+      description:
+        "Al cerrar se elige una categoría, como venta cerrada, cotización enviada o soporte resuelto, y la IA guarda un resumen. Los reportes muestran cuántos cierres hubo de cada tipo y quién cerró: un asesor, la IA o el cierre automático.",
+      badge: "Desde Crecimiento",
+    },
+    {
+      icon: Grid3x3,
+      title: "Mapa de calor",
+      description: "Muestra qué días y a qué horas llegan más conversaciones, para planear turnos y el horario de la IA.",
+      badge: "Desde Crecimiento",
+    },
+    {
+      icon: Filter,
+      title: "Filtros y exportación a Excel",
+      description:
+        "Filtra por fechas, agente, coordinador, campaña o canal, y descarga el reporte en Excel con una hoja por sección. Cada agente ve solo sus datos, cada coordinador los de su equipo y los administradores los de toda la empresa.",
       badge: "Desde Crecimiento",
     },
     {
@@ -114,6 +136,11 @@ export const reportesAnalitica: ModulePageData = {
       question: "¿Para qué sirven los reportes de atención al cliente?",
       answer:
         "Para saber cómo está trabajando el equipo, detectar oportunidades de mejora y tomar decisiones sobre turnos, capacitación y automatización con información real.",
+    },
+    {
+      question: "¿Puedo exportar los reportes a Excel?",
+      answer:
+        "Sí. Eliges el rango de fechas y descargas un archivo de Excel con una hoja por sección: conversaciones, agentes, contactos, ciclo de vida y mensajes.",
     },
     {
       question: "¿Me ayudan a interpretar los reportes?",

@@ -1,4 +1,4 @@
-import { FileText, Headphones, Megaphone, MessagesSquare, Repeat, Shuffle, Tag, Zap, Bot } from "lucide-react";
+import { Bell, FileText, GalleryHorizontal, Headphones, Megaphone, MessagesSquare, Repeat, Shuffle, Smartphone, Tag, Zap, Bot } from "lucide-react";
 import type { ModulePageData } from "./types";
 
 export const whatsappBusinessApi: ModulePageData = {
@@ -13,6 +13,7 @@ export const whatsappBusinessApi: ModulePageData = {
   h1: "WhatsApp Business API para atender a tus clientes con todo tu equipo",
   intro: [
     "WhatsApp Business API es la conexión oficial de Meta para que las empresas atiendan por WhatsApp a escala. En crear.chat conectas el número de tu empresa y lo atienden varios asesores al mismo tiempo, con plantillas, difusiones, respuestas rápidas e inteligencia artificial.",
+    "Si ya atiendes con la app WhatsApp Business en el celular, puedes conectar ese mismo número sin dejar de usar la app.",
     "Además de WhatsApp, puedes atender Instagram y Facebook Messenger desde el mismo lugar.",
   ],
   availability: [
@@ -55,6 +56,12 @@ export const whatsappBusinessApi: ModulePageData = {
       badge: "Todos los planes",
     },
     {
+      icon: Smartphone,
+      title: "Sigue usando tu app en el celular",
+      description:
+        "Conecta el número que ya usas en la app WhatsApp Business sin dejarla: tus contactos y el historial de chats pasan a crear.chat, y puedes responder desde el celular o desde la plataforma.",
+    },
+    {
       icon: Headphones,
       title: "Varios agentes humanos",
       description: "Tu equipo atiende el mismo número al mismo tiempo: de 2 agentes en Inicio a 10 en Elite.",
@@ -82,7 +89,15 @@ export const whatsappBusinessApi: ModulePageData = {
     {
       icon: Megaphone,
       title: "Difusiones y campañas",
-      description: "Envíos a listas de contactos para promociones, lanzamientos y recordatorios.",
+      description:
+        "Envíos a listas de contactos para promociones, lanzamientos y recordatorios. Con un archivo CSV cada persona recibe sus propios datos, como la fecha y la hora de su cita, y ves el resultado de cada destinatario.",
+      badge: "Desde Crecimiento",
+    },
+    {
+      icon: GalleryHorizontal,
+      title: "Plantillas con botones y carrusel",
+      description:
+        "Agrega botones de respuesta, enlace o llamada, o muestra de 2 a 10 tarjetas deslizables con imagen o video. Según el botón que toque el cliente, por ejemplo «Sí asistiré», puede recibir una etiqueta automáticamente.",
       badge: "Desde Crecimiento",
     },
     {
@@ -95,6 +110,13 @@ export const whatsappBusinessApi: ModulePageData = {
       icon: Bot,
       title: "Agentes y asistente de IA",
       description: "La IA atiende consultas a cualquier hora y sugiere respuestas a tus asesores.",
+      badge: "Todos los planes",
+    },
+    {
+      icon: Bell,
+      title: "Avisos al equipo y app en el celular",
+      description:
+        "Cada asesor recibe una notificación con sonido cuando le asignan una conversación o un cliente pide hablar con una persona. Tu equipo puede instalar crear.chat en el celular como una app, sin pasar por tiendas de aplicaciones.",
       badge: "Todos los planes",
     },
     {
@@ -162,6 +184,11 @@ export const whatsappBusinessApi: ModulePageData = {
       question: "¿En qué se diferencia de la aplicación WhatsApp Business?",
       answer:
         "La aplicación WhatsApp Business está pensada para negocios pequeños que atienden desde el teléfono. WhatsApp Business API se usa a través de una plataforma como crear.chat y permite trabajar en equipo, automatizar, integrar otros sistemas y enviar difusiones.",
+    },
+    {
+      question: "¿Puedo seguir usando la app WhatsApp Business en mi celular?",
+      answer:
+        "Sí. Con el modo coexistencia conectas el número que ya usas en la app WhatsApp Business sin dejar de usarla. Al conectarlo se traen tus contactos y, si lo aceptas, el historial de chats. Lo que respondes desde el celular también aparece en crear.chat, y la IA se pausa en esa conversación para no responder encima de tu equipo.",
     },
     {
       question: "¿Cuántas personas pueden atender el mismo número?",

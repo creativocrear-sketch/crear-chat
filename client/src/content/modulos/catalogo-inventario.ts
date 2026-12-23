@@ -1,4 +1,4 @@
-import { CreditCard, FileSpreadsheet, Globe, MessageCircle, Package, Boxes } from "lucide-react";
+import { CreditCard, FileSpreadsheet, Globe, MessageCircle, Package, Boxes, ShoppingCart, ReceiptText } from "lucide-react";
 import type { ModulePageData } from "./types";
 
 export const catalogoInventario: ModulePageData = {
@@ -7,12 +7,13 @@ export const catalogoInventario: ModulePageData = {
   seo: {
     title: "Catálogo digital para vender por WhatsApp | crear.chat",
     description:
-      "Publica un catálogo digital con página pública, gestiona productos e inventario y cobra por WhatsApp. Desde 1.000 productos en el plan Crecimiento de crear.chat.",
+      "Publica un catálogo digital, recibe pedidos dentro de WhatsApp con el total y tus datos de pago, gestiona productos e inventario y cobra por WhatsApp. Desde el plan Crecimiento de crear.chat.",
   },
   eyebrow: "Módulo · Productos y comercio",
   h1: "Catálogo digital e inventario para vender por WhatsApp",
   intro: [
     "Con el módulo de catálogo e inventario de crear.chat organizas tus productos y los publicas en una página pública que puedes compartir con tus clientes durante la conversación.",
+    "Con los pedidos por WhatsApp, tus clientes eligen productos del catálogo dentro del chat, confirman el pedido y reciben el total con tus datos de pago; tu equipo verifica el comprobante.",
     "Está disponible desde el plan Crecimiento, y la capacidad de productos crece con cada plan.",
   ],
   availability: [{ label: "Catálogo e inventario", values: [false, "1.000 productos", "10.000 productos", "Ilimitado"] }],
@@ -67,7 +68,22 @@ export const catalogoInventario: ModulePageData = {
     {
       icon: MessageCircle,
       title: "Catálogo en la conversación",
-      description: "Comparte productos por WhatsApp, Instagram o Messenger mientras atiendes.",
+      description:
+        "Comparte productos por WhatsApp, Instagram o Messenger mientras atiendes. En WhatsApp el catálogo llega producto por producto, con foto, nombre y descripción, y desde el chat puedes enviar la foto de un producto.",
+    },
+    {
+      icon: ShoppingCart,
+      title: "Pedidos por WhatsApp",
+      description:
+        "El cliente arma su pedido con botones de WhatsApp o escribiéndole al Agente de IA, por ejemplo «agrégame 2 camisas azules». Al confirmar recibe el total y tus datos de pago, y tu equipo verifica el comprobante antes de marcarlo como pagado.",
+      badge: "Desde Crecimiento",
+    },
+    {
+      icon: ReceiptText,
+      title: "Pedidos y compras abandonadas",
+      description:
+        "Una página reúne los pedidos en curso, abandonados, pagados y cancelados, con el cliente, los productos, el total y el agente asignado. Así sabes qué pedidos retomar y cuántos se recuperan.",
+      badge: "Desde Crecimiento",
     },
     {
       icon: CreditCard,
@@ -82,6 +98,7 @@ export const catalogoInventario: ModulePageData = {
     "Información de productos igual para todo el equipo",
     "Respuestas sobre disponibilidad con datos actualizados",
     "Puedes cerrar la venta y cobrar en la misma conversación",
+    "Pedidos ordenados, con total y datos de pago enviados sin errores",
     "Capacidad que crece con tu negocio: de 1.000 productos a ilimitados",
   ],
   examples: [
@@ -108,7 +125,8 @@ export const catalogoInventario: ModulePageData = {
     title: "Catálogo, conversación e inteligencia artificial en el mismo lugar",
     paragraphs: [
       "El catálogo se comparte en las conversaciones de WhatsApp Business API, Instagram y Messenger, y puedes incluir su enlace en tus respuestas rápidas o flujos de chatbot para no escribir de nuevo la información de tus productos.",
-      "Con el adicional de Cobros por WhatsApp completas el ciclo de venta: el cliente ve el producto, lo pide y paga desde el mismo chat.",
+      "Con los pedidos por WhatsApp el cliente arma y confirma su pedido en el chat, con botones o escribiéndole a la IA, y recibe el total con tus datos de pago. La IA no inventa productos ni precios y nunca da un pago por aprobado: el comprobante lo verifica una persona de tu equipo.",
+      "Con el adicional de Cobros por WhatsApp también puedes enviar links de pago de tu pasarela dentro de la conversación.",
     ],
   },
   consulting: {
@@ -131,6 +149,16 @@ export const catalogoInventario: ModulePageData = {
     {
       question: "¿Puedo cargar los productos desde Excel?",
       answer: "Sí. Puedes cargar tus productos desde un archivo de Excel, sin crearlos uno por uno.",
+    },
+    {
+      question: "¿Mis clientes pueden hacer pedidos dentro de WhatsApp?",
+      answer:
+        "Sí. Eligen productos del catálogo con botones de WhatsApp o escribiéndole al Agente de IA, ven el resumen con el total y confirman. Al confirmar reciben tus datos de pago, envían el comprobante como foto o PDF y tu equipo lo verifica. Funciona con WhatsApp Business API y con productos activos que tengan precio.",
+    },
+    {
+      question: "¿Qué pasa con los pedidos que el cliente no termina?",
+      answer:
+        "Si un pedido sin pagar se queda sin movimiento durante el tiempo que definas (24 horas por defecto), se marca como abandonado y aparece en la página de Pedidos para que tu equipo lo retome desde la conversación.",
     },
     {
       question: "¿Puedo cobrar por WhatsApp?",

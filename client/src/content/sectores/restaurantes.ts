@@ -44,8 +44,8 @@ export const restaurantes: SectorPageData = {
       icon: ShoppingBag,
       title: "Pedidos a domicilio ordenados",
       description:
-        "Varias personas atienden el mismo número, cada pedido se asigna a quien lo gestiona y las etiquetas indican su estado: nuevo, en preparación o enviado.",
-      modules: [M.whatsapp, M.crm],
+        "El cliente arma su pedido con el menú del catálogo, con botones o escribiéndole a la IA, y al confirmar recibe el total y tus datos de pago. Varias personas atienden el mismo número y la página de Pedidos muestra los que están en curso, pagados o abandonados.",
+      modules: [M.catalogo, M.whatsapp],
     },
     {
       icon: Clock,
@@ -111,7 +111,8 @@ export const restaurantes: SectorPageData = {
     },
     {
       question: "¿Puedo cobrar los pedidos por WhatsApp?",
-      answer: "Sí, con el adicional Cobros por WhatsApp, que envía links de pago dentro de la conversación.",
+      answer:
+        "Sí. Con los pedidos por WhatsApp, al confirmar el pedido el cliente recibe el total con tus datos de pago (por ejemplo, tu cuenta o Nequi) y envía el comprobante para que tu equipo lo verifique. Con el adicional Cobros por WhatsApp también puedes enviar links de pago de tu pasarela.",
     },
   ],
   cta: {
