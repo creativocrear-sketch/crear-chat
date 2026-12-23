@@ -18,6 +18,8 @@ import {
   Boxes,
   CalendarDays,
   Webhook,
+  ShoppingCart,
+  Smartphone,
   type LucideIcon,
 } from "lucide-react";
 
@@ -56,6 +58,15 @@ export const MODULE_GROUPS: ModuleGroup[] = [
         href: "/modulos/whatsapp-business-api",
         icon: MessageCircle,
         availability: "Todos los planes",
+      },
+      {
+        name: "WhatsApp en el celular",
+        title: "Conecta tu número sin dejar la app",
+        description:
+          "Si ya atiendes con la app WhatsApp Business, conecta ese mismo número a crear.chat y sigue usando el celular. Tus contactos y tu historial de chats pasan a la plataforma.",
+        benefit: "Das el paso a la atención en equipo sin cambiar de número.",
+        href: "/modulos/whatsapp-business-api",
+        icon: Smartphone,
       },
       {
         name: "Plantillas",
@@ -162,7 +173,7 @@ export const MODULE_GROUPS: ModuleGroup[] = [
         name: "Agentes de IA",
         title: "IA que atiende a cualquier hora",
         description:
-          "Agentes de inteligencia artificial que responden las consultas de tus clientes 24/7, también cuando tu equipo no está conectado.",
+          "Agentes de inteligencia artificial que responden las consultas de tus clientes 24/7, entienden las fotos que envían, etiquetan las conversaciones y pasan a una persona cuando hace falta.",
         benefit: "Tus clientes reciben respuesta aunque sea de noche o fin de semana.",
         href: "/modulos/inteligencia-artificial",
         icon: Bot,
@@ -220,6 +231,16 @@ export const MODULE_GROUPS: ModuleGroup[] = [
         benefit: "Respondes sobre disponibilidad con información al día.",
         href: "/modulos/catalogo-inventario",
         icon: Boxes,
+        availability: "Desde Crecimiento",
+      },
+      {
+        name: "Pedidos por WhatsApp",
+        title: "El cliente arma su pedido en el chat",
+        description:
+          "Tus clientes eligen productos del catálogo con botones o escribiéndole a la IA, confirman y reciben el total con tus datos de pago. Tu equipo verifica el comprobante y ve los pedidos abandonados.",
+        benefit: "Vendes por WhatsApp con pedidos ordenados y sin errores en el total.",
+        href: "/modulos/catalogo-inventario",
+        icon: ShoppingCart,
         availability: "Desde Crecimiento",
       },
       {
