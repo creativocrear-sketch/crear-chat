@@ -1,4 +1,4 @@
-import { Bot, CalendarDays, Clock, Gauge, Sparkles, Users } from "lucide-react";
+import { Bot, CalendarDays, Clock, Gauge, KeyRound, Sparkles, UserCheck, Users } from "lucide-react";
 import type { ModulePageData } from "./types";
 
 export const inteligenciaArtificial: ModulePageData = {
@@ -13,10 +13,12 @@ export const inteligenciaArtificial: ModulePageData = {
   h1: "Inteligencia artificial para atender a tus clientes por WhatsApp",
   intro: [
     "crear.chat incluye dos herramientas de inteligencia artificial en todos sus planes: el Agente de IA, que atiende a tus clientes de forma automática a cualquier hora, y el Asistente de IA, que le sugiere respuestas a tu equipo mientras conversa.",
+    "Y si tu empresa ya trabaja con un proveedor de IA, con IA Propia el Agente de IA puede responder con tu propia cuenta de OpenAI, Azure, Gemini, Anthropic u otro proveedor compatible, usando el modelo que elijas.",
   ],
   availability: [
     { label: "Agentes de IA", values: [true, true, true, true] },
     { label: "Asistente de IA", values: [true, true, true, true] },
+    { label: "IA Propia (tu proveedor de IA)", values: [true, true, true, true] },
     { label: "Respuestas de IA", values: ["500 al mes", "3.000 al mes", "15.000 al mes", "Ilimitadas"] },
   ],
   problem: {
@@ -73,6 +75,19 @@ export const inteligenciaArtificial: ModulePageData = {
       description: "La IA y tus agentes humanos trabajan sobre las mismas conversaciones y el mismo historial del cliente.",
     },
     {
+      icon: UserCheck,
+      title: "Continuidad con tu asesor",
+      description:
+        "Si un cliente vuelve a escribir en los 7 días siguientes a que lo atendió una persona de tu equipo, la conversación regresa a ese asesor y la IA solo le avisa al cliente que pronto le responderá.",
+    },
+    {
+      icon: KeyRound,
+      title: "IA Propia",
+      description:
+        "Conecta tu cuenta de OpenAI, Azure, Gemini, Anthropic, Groq o un modelo en tu propio servidor, y elige el modelo con el que responde tu agente. Tu API Key se guarda encriptada.",
+      badge: "Todos los planes",
+    },
+    {
       icon: Gauge,
       title: "Respuestas de IA según tu plan",
       description: "500 respuestas al mes en Inicio, 3.000 en Crecimiento, 15.000 en PRO e ilimitadas en Elite.",
@@ -85,6 +100,7 @@ export const inteligenciaArtificial: ModulePageData = {
     "Respuestas más rápidas y mejor redactadas con el asistente",
     "Citas registradas mientras tu equipo descansa",
     "IA incluida en todos los planes, sin contratar otra herramienta",
+    "Libertad para usar tu propio proveedor y modelo de IA, con tu cuenta y tu contrato",
   ],
   examples: [
     {
@@ -143,6 +159,21 @@ export const inteligenciaArtificial: ModulePageData = {
       question: "¿El Agente de IA puede agendar citas?",
       answer:
         "Sí. Si tienes la Agenda configurada, el agente consulta los horarios libres, le pide al cliente su nombre y teléfono, y registra la cita en estado pendiente. Solo ofrece los horarios que hayas definido en tu disponibilidad.",
+    },
+    {
+      question: "¿Puedo usar mi propia cuenta de OpenAI u otro proveedor de IA?",
+      answer:
+        "Sí. Con IA Propia conectas la API de tu proveedor (OpenAI, Azure OpenAI, Google Gemini, Anthropic, Groq, OpenRouter o un modelo en tu propio servidor, siempre que sea compatible con el formato de OpenAI) y eliges el modelo. El Agente de IA responde a tus clientes con tu cuenta y conserva tus instrucciones, tu base de conocimiento y tus productos. Se activa o se apaga en cada agente cuando quieras.",
+    },
+    {
+      question: "¿Qué gano usando IA Propia?",
+      answer:
+        "Eliges el modelo que mejor se ajusta a tu negocio, las conversaciones se procesan bajo el contrato que tú tienes con tu proveedor, y ves y controlas el gasto en IA desde tu propia cuenta. Las respuestas del agente siguen contando en el límite mensual de respuestas de IA de tu plan.",
+    },
+    {
+      question: "¿Qué pasa si un cliente que ya atendió un asesor vuelve a escribir?",
+      answer:
+        "Si la última respuesta se la dio una persona de tu equipo en los últimos 7 días, la conversación nueva se le asigna directamente a ella y recibe una notificación. La IA no responde el tema; solo le avisa al cliente que su asesor le contestará en breve.",
     },
     {
       question: "¿La IA reemplaza a mi equipo?",

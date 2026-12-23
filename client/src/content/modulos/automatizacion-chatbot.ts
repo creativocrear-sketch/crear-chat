@@ -1,4 +1,4 @@
-import { Bot, KeyRound, Plug, Workflow, Zap, Hand } from "lucide-react";
+import { Bot, KeyRound, Plug, Sparkles, Workflow, Zap, Hand } from "lucide-react";
 import type { ModulePageData } from "./types";
 
 export const automatizacionChatbot: ModulePageData = {
@@ -13,6 +13,7 @@ export const automatizacionChatbot: ModulePageData = {
   h1: "Chatbot para WhatsApp y automatización de conversaciones",
   intro: [
     "Los flujos de chatbot de crear.chat responden automáticamente cuando el cliente escribe una palabra clave. Sirven para dar la bienvenida, mostrar opciones, resolver preguntas frecuentes y ordenar la conversación antes de que llegue a tu equipo.",
+    "Puedes armarlos en un editor visual o describir con tus palabras lo que necesitas y dejar que la IA arme el flujo por ti.",
     "Todos los planes incluyen flujos de chatbot; la cantidad depende del plan.",
   ],
   availability: [
@@ -51,6 +52,13 @@ export const automatizacionChatbot: ModulePageData = {
       badge: "Todos los planes",
     },
     {
+      icon: Sparkles,
+      title: "Flujos creados con IA",
+      description:
+        "Describe lo que debe hacer el bot, por ejemplo «muestra 3 botones y si elige asesor asígnalo a Laura», y la IA arma el flujo. Queda desactivado para que lo revises antes de usarlo.",
+      badge: "Todos los planes",
+    },
+    {
       icon: KeyRound,
       title: "Activación por palabras clave",
       description: "Cada flujo responde cuando el cliente escribe las palabras que definiste.",
@@ -58,7 +66,8 @@ export const automatizacionChatbot: ModulePageData = {
     {
       icon: Zap,
       title: "Respuestas rápidas",
-      description: "Atajos para que tus asesores respondan en segundos lo que no está automatizado.",
+      description:
+        "Atajos para que tus asesores respondan en segundos lo que no está automatizado. Las preguntas frecuentes de tu Agente de IA se convierten en respuestas rápidas con un clic.",
       badge: "Todos los planes",
     },
     {
@@ -140,6 +149,11 @@ export const automatizacionChatbot: ModulePageData = {
       question: "¿Qué diferencia hay entre un flujo de chatbot y el Agente de IA?",
       answer:
         "El flujo de chatbot sigue reglas fijas y responde ante palabras clave. El Agente de IA conversa de forma natural y atiende consultas que no siguen un guion. Puedes usar ambos.",
+    },
+    {
+      question: "¿Puedo crear un flujo describiéndolo con mis palabras?",
+      answer:
+        "Sí. Con «Crear con IA» escribes qué debe hacer el bot y la IA arma el flujo con mensajes, botones, preguntas, etiquetas y asignaciones. Se guarda desactivado y te muestra qué revisar antes de activarlo. Cada flujo generado cuenta como 1 respuesta de IA de tu plan.",
     },
     {
       question: "¿Me ayudan a crear los flujos de chatbot?",
