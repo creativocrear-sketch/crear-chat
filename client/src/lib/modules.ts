@@ -137,7 +137,7 @@ export const MODULE_GROUPS: ModuleGroup[] = [
         name: "Contactos",
         title: "Base de contactos con historial",
         description:
-          "Cada persona que te escribe queda registrada con su historial de conversaciones. La capacidad va de 500 a 5.000 contactos según el plan.",
+          "Cada persona que te escribe queda registrada con su historial de conversaciones y notas internas, y puedes importar tus contactos desde CSV. La capacidad va de 500 a 5.000 contactos según el plan.",
         benefit: "Tu base de clientes crece ordenada con cada conversación.",
         href: "/modulos/crm",
         icon: Users,
@@ -157,7 +157,7 @@ export const MODULE_GROUPS: ModuleGroup[] = [
         name: "Agenda y citas",
         title: "Citas agendadas desde WhatsApp",
         description:
-          "Publica tus horarios disponibles y gestiona las citas de tus clientes. El Agente de IA puede consultar tu disponibilidad y registrar citas mientras conversa por WhatsApp.",
+          "Publica tus horarios con la duración y el descanso que necesites, bloquea festivos o vacaciones y gestiona las citas. El Agente de IA puede consultar tu disponibilidad y registrar citas mientras conversa por WhatsApp.",
         benefit: "Tus clientes agendan sin esperar a que alguien les conteste.",
         href: "/modulos/crm",
         icon: CalendarDays,
@@ -192,7 +192,7 @@ export const MODULE_GROUPS: ModuleGroup[] = [
         name: "Flujos de chatbot",
         title: "Respuestas automáticas por palabra clave",
         description:
-          "Diseña flujos que se activan con palabras clave para dar la bienvenida, mostrar opciones y orientar al cliente. De 3 flujos en Inicio a ilimitados en Elite.",
+          "Diseña flujos con botones, preguntas y condiciones que se activan con palabras clave, un saludo o cuando el cliente deja de responder. De 3 flujos en Inicio a ilimitados en Elite.",
         benefit: "Las preguntas repetitivas se resuelven solas.",
         href: "/modulos/automatizacion-chatbot",
         icon: Workflow,

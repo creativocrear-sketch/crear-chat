@@ -82,7 +82,7 @@ export const catalogoInventario: ModulePageData = {
       icon: ReceiptText,
       title: "Pedidos y compras abandonadas",
       description:
-        "Una página reúne los pedidos en curso, abandonados, pagados y cancelados, con el cliente, los productos, el total y el agente asignado. Así sabes qué pedidos retomar y cuántos se recuperan.",
+        "Una página reúne los pedidos en curso, abandonados, pagados y cancelados, con el cliente, los productos, el total y el agente asignado. Así sabes qué pedidos retomar y cuántos se recuperan. Las ventas cerradas por otro medio se pueden registrar a mano como compra del contacto.",
       badge: "Desde Crecimiento",
     },
     {

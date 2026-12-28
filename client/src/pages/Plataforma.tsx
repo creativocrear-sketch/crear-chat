@@ -106,7 +106,7 @@ const CAPABILITIES = [
     title: "Flujos de chatbot",
     badge: "Todos los planes",
     href: "/modulos/automatizacion-chatbot",
-    text: "Respuestas automáticas por palabra clave para dar la bienvenida, mostrar opciones y orientar al cliente. También puedes crearlos con IA describiendo lo que necesitas.",
+    text: "Respuestas automáticas con botones, preguntas y condiciones, que se activan por palabra clave, saludo o cuando el cliente deja de responder. También puedes crearlos con IA describiendo lo que necesitas.",
   },
   {
     icon: Plug,

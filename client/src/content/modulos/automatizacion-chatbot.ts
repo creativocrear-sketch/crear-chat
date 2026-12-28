@@ -1,4 +1,4 @@
-import { Bot, KeyRound, Plug, Sparkles, Workflow, Zap, Hand } from "lucide-react";
+import { Bot, BellOff, GitBranch, KeyRound, ListChecks, Plug, Sparkles, Timer, Workflow, Zap, Hand } from "lucide-react";
 import type { ModulePageData } from "./types";
 
 export const automatizacionChatbot: ModulePageData = {
@@ -7,12 +7,12 @@ export const automatizacionChatbot: ModulePageData = {
   seo: {
     title: "Chatbot para WhatsApp y automatización | crear.chat",
     description:
-      "Crea flujos de chatbot para WhatsApp que responden por palabras clave, dan la bienvenida y orientan a tus clientes. De 3 flujos a ilimitados según tu plan.",
+      "Crea flujos de chatbot para WhatsApp con botones, preguntas, condiciones y seguimiento automático cuando el cliente no responde. De 3 flujos a ilimitados según tu plan.",
   },
   eyebrow: "Módulo · Inteligencia y automatización",
   h1: "Chatbot para WhatsApp y automatización de conversaciones",
   intro: [
-    "Los flujos de chatbot de crear.chat responden automáticamente cuando el cliente escribe una palabra clave. Sirven para dar la bienvenida, mostrar opciones, resolver preguntas frecuentes y ordenar la conversación antes de que llegue a tu equipo.",
+    "Los flujos de chatbot de crear.chat responden automáticamente cuando el cliente escribe una palabra clave, saluda o inicia una conversación, y también pueden hacerle seguimiento cuando deja de responder. Sirven para dar la bienvenida, mostrar opciones, pedir datos, resolver preguntas frecuentes y ordenar la conversación antes de que llegue a tu equipo.",
     "Puedes armarlos en un editor visual o describir con tus palabras lo que necesitas y dejar que la IA arme el flujo por ti.",
     "Todos los planes incluyen flujos de chatbot; la cantidad depende del plan.",
   ],
@@ -38,8 +38,8 @@ export const automatizacionChatbot: ModulePageData = {
     title: "Cómo funciona un flujo de chatbot",
     intro: "Estos son ejemplos de uso, no configuraciones predeterminadas: cada flujo se diseña según tu operación.",
     steps: [
-      { title: "Defines la palabra clave", description: "Por ejemplo «horarios», «precios» o «hola»." },
-      { title: "Diseñas la respuesta", description: "El mensaje o las opciones que verá el cliente." },
+      { title: "Eliges cuándo se activa", description: "Una palabra clave como «horarios», un saludo, el primer mensaje o el silencio del cliente." },
+      { title: "Diseñas los pasos", description: "Mensajes, botones, preguntas, condiciones y acciones en el editor visual, o descríbelo y la IA lo arma." },
       { title: "El cliente escribe", description: "Cuando el mensaje coincide, el flujo responde automáticamente." },
       { title: "Tu equipo continúa", description: "Si la conversación necesita una persona, un asesor la atiende." },
     ],
@@ -60,8 +60,33 @@ export const automatizacionChatbot: ModulePageData = {
     },
     {
       icon: KeyRound,
-      title: "Activación por palabras clave",
-      description: "Cada flujo responde cuando el cliente escribe las palabras que definiste.",
+      title: "Varias formas de activarse",
+      description:
+        "Por palabras clave como «precio» o «horarios», con el primer mensaje de una conversación, con un saludo, cuando el cliente se suscribe o con cualquier mensaje.",
+    },
+    {
+      icon: Timer,
+      title: "Seguimiento cuando el cliente no responde",
+      description:
+        "Un flujo puede iniciarse solo cuando el cliente deja de contestar, entre 5 minutos y 23 horas después de que tu equipo, la IA o un flujo le escribió. Ideal para retomar una cotización o recordar un pedido pendiente.",
+    },
+    {
+      icon: ListChecks,
+      title: "Botones, listas y preguntas",
+      description:
+        "Envía mensajes, imágenes, botones y listas de opciones de WhatsApp. Haz preguntas, guarda las respuestas (nombre, ciudad, producto) y úsalas en los siguientes mensajes.",
+    },
+    {
+      icon: GitBranch,
+      title: "Condiciones y acciones",
+      description:
+        "Lleva a cada cliente por un camino distinto según sus respuestas, espera el tiempo que indiques, agrega etiquetas, asigna la conversación a un asesor, guarda notas internas o deja que la IA escriba una respuesta en un paso del flujo.",
+    },
+    {
+      icon: BellOff,
+      title: "Desuscribir contactos",
+      description:
+        "Si un cliente no quiere recibir más mensajes automáticos, el flujo lo marca como desuscrito: deja de recibir flujos y respuestas de la IA, y tu equipo puede seguir escribiéndole.",
     },
     {
       icon: Zap,
@@ -79,7 +104,8 @@ export const automatizacionChatbot: ModulePageData = {
     {
       icon: Plug,
       title: "Automatización con otras herramientas",
-      description: "Conecta crear.chat con Google Sheets, Zapier, Make, Slack o webhook para automatizar procesos.",
+      description:
+        "Conecta crear.chat con Google Sheets, Zapier, Make, Slack o webhook. Un flujo puede, por ejemplo, agregar una fila a tu hoja de cálculo con los datos que dio el cliente.",
       badge: "Desde PRO",
     },
     {
@@ -154,6 +180,16 @@ export const automatizacionChatbot: ModulePageData = {
       question: "¿Puedo crear un flujo describiéndolo con mis palabras?",
       answer:
         "Sí. Con «Crear con IA» escribes qué debe hacer el bot y la IA arma el flujo con mensajes, botones, preguntas, etiquetas y asignaciones. Se guarda desactivado y te muestra qué revisar antes de activarlo. Cada flujo generado cuenta como 1 respuesta de IA de tu plan.",
+    },
+    {
+      question: "¿Un flujo puede escribirle al cliente si deja de responder?",
+      answer:
+        "Sí. Con la activación por inactividad, el flujo se inicia solo cuando el cliente no ha contestado durante el tiempo que definas, entre 5 minutos y 23 horas, después de que le escribieron. Se activa una sola vez por cada silencio y no lo hace si la conversación está resuelta o si un asesor la está atendiendo. En WhatsApp debe ocurrir dentro de las 24 horas siguientes al último mensaje del cliente.",
+    },
+    {
+      question: "¿Qué puede hacer un flujo además de responder?",
+      answer:
+        "Puede hacer preguntas y guardar las respuestas, tomar caminos distintos según lo que diga el cliente, esperar, agregar o quitar etiquetas, asignar la conversación a un asesor, cambiar su estado, guardar notas internas en el contacto, pasar a otro flujo, cerrar la conversación o usar la IA en un paso. Con las integraciones también puede agregar filas a Google Sheets.",
     },
     {
       question: "¿Me ayudan a crear los flujos de chatbot?",
