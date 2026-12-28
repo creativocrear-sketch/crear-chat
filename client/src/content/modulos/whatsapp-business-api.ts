@@ -1,4 +1,4 @@
-import { Bell, FileText, GalleryHorizontal, Headphones, Megaphone, MessagesSquare, Repeat, Shuffle, Smartphone, Tag, Zap, Bot } from "lucide-react";
+import { Bell, FileText, Timer, GalleryHorizontal, Headphones, Megaphone, MessagesSquare, Repeat, Shuffle, Smartphone, Tag, Zap, Bot } from "lucide-react";
 import type { ModulePageData } from "./types";
 
 export const whatsappBusinessApi: ModulePageData = {
@@ -83,7 +83,7 @@ export const whatsappBusinessApi: ModulePageData = {
       icon: FileText,
       title: "Plantillas aprobadas por Meta",
       description:
-        "Mensajes preaprobados para iniciar conversaciones o escribir fuera de la ventana de atención que permite WhatsApp.",
+        "Mensajes preaprobados para iniciar conversaciones o escribir cuando pasaron más de 24 horas desde el último mensaje del cliente.",
       badge: "Desde Crecimiento",
     },
     {
@@ -92,6 +92,12 @@ export const whatsappBusinessApi: ModulePageData = {
       description:
         "Envíos a listas de contactos para promociones, lanzamientos y recordatorios. Con un archivo CSV cada persona recibe sus propios datos, como la fecha y la hora de su cita, y ves el resultado de cada destinatario.",
       badge: "Desde Crecimiento",
+    },
+    {
+      icon: Timer,
+      title: "Ventana de 24 horas a la vista",
+      description:
+        "WhatsApp solo permite escribir libremente durante las 24 horas siguientes al último mensaje del cliente. Cada conversación muestra cuánto tiempo queda y, si la ventana se cerró, ofrece directamente las plantillas, para que tu equipo no envíe mensajes que WhatsApp rechazaría.",
     },
     {
       icon: GalleryHorizontal,
@@ -203,7 +209,12 @@ export const whatsappBusinessApi: ModulePageData = {
     {
       question: "¿Qué son las plantillas de WhatsApp?",
       answer:
-        "Son mensajes que Meta revisa y aprueba antes de que puedas usarlos. Se necesitan para iniciar una conversación con un cliente o para escribirle cuando ha pasado la ventana de atención que permite WhatsApp. En crear.chat están disponibles desde el plan Crecimiento.",
+        "Son mensajes que Meta revisa y aprueba antes de que puedas usarlos. Se necesitan para iniciar una conversación con un cliente o para escribirle cuando han pasado más de 24 horas desde su último mensaje. En crear.chat están disponibles desde el plan Crecimiento.",
+    },
+    {
+      question: "¿Qué es la ventana de 24 horas de WhatsApp?",
+      answer:
+        "Es la regla de WhatsApp Business API según la cual solo puedes escribirle libremente a un cliente durante las 24 horas siguientes a su último mensaje. Después solo se pueden enviar plantillas aprobadas por Meta, y la ventana se vuelve a abrir cuando el cliente responde, no al enviarle una plantilla. En crear.chat cada conversación muestra el tiempo que queda; con la ventana cerrada aparece el botón de plantillas en lugar del cuadro de texto, y cuando el cliente contesta puedes volver a escribirle con normalidad.",
     },
     {
       question: "¿También puedo atender Instagram y Facebook Messenger?",
