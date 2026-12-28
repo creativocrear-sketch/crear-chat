@@ -1,4 +1,4 @@
-import { CalendarDays, History, ListChecks, Shuffle, Tag, Users } from "lucide-react";
+import { CalendarDays, FileUp, History, ListChecks, NotebookPen, Shuffle, Tag, Users } from "lucide-react";
 import type { ModulePageData } from "./types";
 
 export const crm: ModulePageData = {
@@ -51,6 +51,20 @@ export const crm: ModulePageData = {
       badge: "Todos los planes",
     },
     {
+      icon: NotebookPen,
+      title: "Notas internas",
+      description:
+        "Agrega a cada contacto notas que solo ve tu equipo, como preferencias, acuerdos o datos importantes. Los flujos de chatbot también pueden guardar ahí lo que respondió el cliente.",
+      badge: "Todos los planes",
+    },
+    {
+      icon: FileUp,
+      title: "Importación desde CSV",
+      description:
+        "Carga tus contactos de una sola vez con un archivo CSV que incluye nombre, teléfono, correo, canal, etiquetas y notas. Si los teléfonos no tienen código de país, lo aplicas a todos en un paso.",
+      badge: "Todos los planes",
+    },
+    {
       icon: ListChecks,
       title: "Listas y bases de datos",
       description: "Agrupa contactos en listas para organizarlos y usarlos en tus campañas.",
@@ -70,20 +84,21 @@ export const crm: ModulePageData = {
     {
       icon: History,
       title: "Ciclo de vida de las conversaciones",
-      description: "Cada conversación tiene un estado, para distinguir lo que está abierto de lo que ya se resolvió.",
+      description:
+        "Ubica cada conversación en una etapa de tu proceso comercial, como nuevo, interesado, propuesta enviada, ganado o perdido, y filtra por etapa. Las etapas se pueden personalizar.",
     },
     {
       icon: CalendarDays,
       title: "Agenda y citas",
       description:
-        "Define tu disponibilidad semanal y gestiona citas de 30 minutos con estados: pendiente, confirmada, completada o cancelada.",
+        "Define tu disponibilidad semanal, la duración de cada cita y el descanso entre citas. Puedes usar horarios especiales para un periodo de fechas, bloquear festivos, vacaciones o unas horas, y gestionar las citas con estados: pendiente, confirmada, completada o cancelada.",
     },
   ],
   benefits: [
     "Toda la información de tus clientes en un solo lugar",
     "Cualquier asesor retoma una conversación sin preguntar de nuevo",
     "Seguimiento comercial ordenado con etiquetas y listas",
-    "Conversaciones con estado claro: sabes qué está abierto y qué ya se resolvió",
+    "Sabes en qué etapa del proceso comercial está cada cliente",
     "Citas registradas y con estado, sin depender del papel",
     "Una base de clientes que crece con cada conversación",
   ],
@@ -139,7 +154,17 @@ export const crm: ModulePageData = {
     {
       question: "¿Puedo agendar citas con mis clientes?",
       answer:
-        "Sí. En la Agenda defines tu disponibilidad semanal y gestionas citas de 30 minutos, creadas a mano por tu equipo o registradas por el agente de IA durante una conversación de WhatsApp. Las citas usan la hora de Colombia.",
+        "Sí. En la Agenda defines tu disponibilidad semanal y gestionas las citas, creadas a mano por tu equipo o registradas por el agente de IA durante una conversación de WhatsApp. Las citas usan la hora de Colombia.",
+    },
+    {
+      question: "¿Puedo ajustar la duración de las citas y bloquear días?",
+      answer:
+        "Sí. Defines la duración de cada cita (30 minutos por defecto), el descanso entre citas, con cuántos días de anticipación se puede agendar y la anticipación mínima. También puedes crear horarios solo para un periodo de fechas, como una feria, y bloquear días completos u horas, como festivos, vacaciones o una reunión. La plataforma no ofrece horarios ocupados ni bloqueados.",
+    },
+    {
+      question: "¿Puedo importar mis contactos?",
+      answer:
+        "Sí. Desde Contactos descargas una plantilla CSV, la llenas con tus contactos (nombre, teléfono, correo, canal, etiquetas y notas) y la subes.",
     },
     {
       question: "¿Puedo conectar mis contactos con otras herramientas?",
